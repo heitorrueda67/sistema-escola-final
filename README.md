@@ -1,2 +1,0 @@
-# sistema-escola-final
-
