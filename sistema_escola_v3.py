@@ -123,3 +123,12 @@ def relatorio_aluno(aluno):
     print("=========================")
 
 
+def calcular_frequencia(aulas_dadas, faltas):
+    presencas = aulas_dadas - faltas
+    percentual = (presencas / aulas_dadas) * 100
+    return round(percentual, 2)
+
+
+
+
+
