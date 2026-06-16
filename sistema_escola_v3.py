@@ -94,4 +94,6 @@ def exibir_aluno(aluno):
     print(f"Idade: {aluno['idade']} anos")
     print("========================")
 
+def calcular_media(notas):
+    return sum(notas) / len(notas)
 
